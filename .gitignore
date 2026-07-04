@@ -1,0 +1,54 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+MemoryCaptures/
+Logs/
+UserSettings/
+
+# Auto-generated VS/IDE files
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts and user prefs
+*.apk
+*.aab
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.mdb
+*.opendb
+
+# Unity project files to ignore (user-specific)
+*.csproj
+*.sln
+*.unityproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Crash and profiler logs
+*.stacktrace
+*.log
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Asset store / exported objects
+ExportedObj/
+*.unitypackage
+
+# Ignore packages lock (optional)
+# Packages/packages-lock.json
